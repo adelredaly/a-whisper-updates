@@ -1,11 +1,11 @@
 {
-  "version": "0.13.14",
-  "notes": "## The update that updates itself\n\nThis one exists to prove the in-app updater end to end: a copy of 0.13.13,\ninstalled the way you install it, finds this version on the feed, downloads it,\ninstalls it in place and comes back up running it - no download link, no manual\ninstaller.\n\nUnder the hood: a headless way to fetch a model by id (`--download-model`), and\nthe Windows smoke test now photographs a scrolled settings page, which is where\nthe new top band shows.",
-  "pub_date": "2026-12-24T19:47:58Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVhHQUJOcTh6MEVwWU83SGtjNWxMcUFEUGVzUXMyUWg4QTNSeHBVZ0VnVWJRZmsvRVNINVh0N3Y5d3FTa3RCT0piTzVRSmlvTHZnU1BVOHQ0R09vU2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQwNjczCWZpbGU6QSBXaGlzcGVyXzAuMTMuMTRfeDY0LXNldHVwLmV4ZQo5cldmQmt2aTJ5Kzl6eEpZWGMybVZzbVdsRGFMS3JvSkdaV2ltU2VCSjA1SHJFUnhSbG56U0pwcUc4Q1hTUXRSZ09tTlcyQ1BmWnY1RUFkMGhZQjZDZz09Cg==",
-      "url": "https://adel2027.github.io/a-whisper-updates/A-Whisper_0.13.14_x64-setup.exe"
-    }
-  }
+ "version": "0.13.14",
+ "notes": "## The update that updates itself\n\nThis one exists to prove the in-app updater end to end: a copy of 0.13.13,\ninstalled the way you install it, finds this version on the feed, downloads it,\ninstalls it in place and comes back up running it - no download link, no manual\ninstaller.\n\nUnder the hood: a headless way to fetch a model by id (`--download-model`), and\nthe Windows smoke test now photographs a scrolled settings page, which is where\nthe new top band shows.",
+ "pub_date": "2026-12-24T19:47:58Z",
+ "platforms": {
+ "windows-x86_64": {
+ "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVhHQUJOcTh6MEVwWU83SGtjNWxMcUFEUGVzUXMyUWg4QTNSeHBVZ0VnVWJRZmsvRVNINVh0N3Y5d3FTa3RCT0piTzVRSmlvTHZnU1BVOHQ0R09vU2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQwNjczCWZpbGU6QSBXaGlzcGVyXzAuMTMuMTRfeDY0LXNldHVwLmV4ZQo5cldmQmt2aTJ5Kzl6eEpZWGMybVZzbVdsRGFMS3JvSkdaV2ltU2VCSjA1SHJFUnhSbG56U0pwcUc4Q1hTUXRSZ09tTlcyQ1BmWnY1RUFkMGhZQjZDZz09Cg==",
+ "url": "https://adelredaly.github.io/a-whisper-updates/A-Whisper_0.13.14_x64-setup.exe"
+ }
+ }
 }
