@@ -1,11 +1,11 @@
 {
-  "version": "0.13.22",
-  "notes": "## Whisper large-v3 Arabic Dialectal v2, in the list\n\nA Whisper large-v3 fine-tune for Arabic dialects, and the first dialect model published as a GGUF this app's engine can load. It joins the list as an ordinary choice: nothing else moves, nothing else changes, and it is not set as anyone's default.\n\nTwo files, same model:\n\n- **Q4_0**, 859 MB, the smaller one, first in the list.\n- **Q8_0**, 1.6 GB, the more accurate one.\n\nBoth download from this app's own release page and every byte is checked against a sha256 before the file is used, so a broken or half-finished download never becomes a model you can pick.\n\n## What it is not\n\nIt has no Egyptian measurement yet, so the Egyptian block does not list it. On the dialect recordings it was trained for it is meant to do better than plain Whisper large-v3, but that is the author's claim, not something this app has measured. Try it beside the model you use now rather than replacing it.",
-  "pub_date": "2027-01-01T00:36:08Z",
+  "version": "0.13.23",
+  "notes": "## Blue Glass, the mark as ink, and Characters\n\n**Blue Glass** is a new theme in Application Theme, beside Graphite: deep blue\nsurfaces with real translucency and blur behind the cards, the rail and the\nstatus bar. Text contrast is at or above Graphite on every pair.\n\nThe app mark is now the drawing itself, in the theme's own ink: no square, no\nbackground behind it, and it turns with the theme. The rail keeps the mark\nalone.\n\nAbout ends with a signature: a portrait built from cells and the name in\npixels. Both light up once and stay lit, and a shimmer keeps moving over them.\n\nThe section called Post Process is called Characters, with a two-heads icon.\nThere is no GitHub block in the rail any more.",
+  "pub_date": "2027-01-01T16:44:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVlpR1ZybDVVQ0VFQmhNV0hXWVpSSHE1cGkvV1IrSHNwa2p5bW1ZQUlpNThITVpIdFpRb1FOSEc3eEtKM0l0VDF3RW9tNURlZ0pSTmRmVnZqeERrNmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzYyOTI3CWZpbGU6QSBXaGlzcGVyXzAuMTMuMjJfeDY0LXNldHVwLmV4ZQptUk83eHA3Z0s1YWJoMW02b0FJVGhVUXIwQkdzaW5wYkZVeU1mQzg4YXVnMHl4K0k2ckNIZEVHZlVpMm96bmtzbXNoMDNyMTdtYjVTTE5XdXpxNUlBUT09Cg==",
-      "url": "https://adelredaly.github.io/a-whisper-updates/A-Whisper_0.13.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVZuaTVST3JpYTZZdWRZbUpBQnZxK0R6bDZuSzM2MDhRRkZLK0RITnhGb2NTQWdzUTU1dVBUU3hPRUgzUnE1THh2ejkxanlaaUMvcFdNR2lpdEFvZmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIxMDMzCWZpbGU6QSBXaGlzcGVyXzAuMTMuMjNfeDY0LXNldHVwLmV4ZQpOdE9kWGJYSFlyL2pFNFhoNzUzVEw5MC9vRkJjTlJDN2FLeWdMZ0c1UmwwSmd3MnFwOXlXZnUxR2MvaXlKRVkxYjQvRXl3dFdaOHZqTUdZcTAyc2xCdz09Cg==",
+      "url": "https://adelredaly.github.io/a-whisper-updates/A-Whisper_0.13.23_x64-setup.exe"
     }
   }
 }
