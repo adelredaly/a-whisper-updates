@@ -1,12 +1,11 @@
 {
-  "version": "0.13.24",
-  "notes": "A Whisper 0.13.24",
-  "pub_date": "2027-01-02T03:05:25Z",
+  "version": "0.13.25",
+  "notes": "A Whisper 0.13.25. TinyASR hears Arabic and English in one model: the language is picked for every sentence, so a sentence is never half Arabic and half English.",
+  "pub_date": "2027-01-02T12:44:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVJJR05PWnBJVzJqVzhseW00clRHMDJBQUlVM3haRkFJMjluckFWd09uVkdOMU9hbEpDczNxWCtUckhOR0VhdUZRTkppQ0R6aG9pWlBNaktXSU4vY1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU3MjAyCWZpbGU6QSBXaGlzcGVyXzAuMTMuMjRfeDY0LXNldHVwLmV4ZQpWU3VRVW02ekpVaHZndDlSTTgrSkdTQXlFdDV3Nmw1VnpOSHJQT0JGeUJ4OE1LT1lWL2k3NUQyb01XTHgzTlcza1pMdnV3YlBCaXhBQlpnYzRGeWFDQT09Cg==",
-      "url": "https://github.com/adelredaly/a-whisper-updates/releases/download/v0.13.24/A-Whisper_0.13.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dWY5dE51aTNpK2crbVNYQlhiNHEwUXVrbVVPNkkwRWdndnp3eTQvWXFkdWc5TnJFNzVWSWFoMlM2dktvdTRlMktnTk04cGhWT0lXTjRjWk9lNDFSckFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkxNDQ1CWZpbGU6QSBXaGlzcGVyXzAuMTMuMjVfeDY0LXNldHVwLmV4ZQpHSGwySW02c1pHQnVpd1hnaTA4Vk9uTDVJUGplWEdmWDVjOTRKVzRBS1BmTVRIZTRVclpMSlM5WEF3NTlYS0RFZVJMMXJzb2t6cVdiK1U0Z3BuTG5EZz09Cg==",
+      "url": "https://github.com/adelredaly/a-whisper-updates/releases/download/v0.13.25/A-Whisper_0.13.25_x64-setup.exe"
     }
   }
 }
-
