@@ -1,11 +1,11 @@
 {
-  "version": "0.13.23",
-  "notes": "## Blue Glass, the mark as ink, and Characters\n\n**Blue Glass** is a new theme in Application Theme, beside Graphite: deep blue\nsurfaces with real translucency and blur behind the cards, the rail and the\nstatus bar. Text contrast is at or above Graphite on every pair.\n\nThe app mark is now the drawing itself, in the theme's own ink: no square, no\nbackground behind it, and it turns with the theme. The rail keeps the mark\nalone.\n\nAbout ends with a signature: a portrait built from cells and the name in\npixels. Both light up once and stay lit, and a shimmer keeps moving over them.\n\nThe section called Post Process is called Characters, with a two-heads icon.\nThere is no GitHub block in the rail any more.",
-  "pub_date": "2027-01-01T16:44:46Z",
+  "version": "0.13.24",
+  "notes": "A Whisper 0.13.24",
+  "pub_date": "2027-01-02T03:05:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVZuaTVST3JpYTZZdWRZbUpBQnZxK0R6bDZuSzM2MDhRRkZLK0RITnhGb2NTQWdzUTU1dVBUU3hPRUgzUnE1THh2ejkxanlaaUMvcFdNR2lpdEFvZmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIxMDMzCWZpbGU6QSBXaGlzcGVyXzAuMTMuMjNfeDY0LXNldHVwLmV4ZQpOdE9kWGJYSFlyL2pFNFhoNzUzVEw5MC9vRkJjTlJDN2FLeWdMZ0c1UmwwSmd3MnFwOXlXZnUxR2MvaXlKRVkxYjQvRXl3dFdaOHZqTUdZcTAyc2xCdz09Cg==",
-      "url": "https://adelredaly.github.io/a-whisper-updates/A-Whisper_0.13.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVJJR05PWnBJVzJqVzhseW00clRHMDJBQUlVM3haRkFJMjluckFWd09uVkdOMU9hbEpDczNxWCtUckhOR0VhdUZRTkppQ0R6aG9pWlBNaktXSU4vY1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU3MjAyCWZpbGU6QSBXaGlzcGVyXzAuMTMuMjRfeDY0LXNldHVwLmV4ZQpWU3VRVW02ekpVaHZndDlSTTgrSkdTQXlFdDV3Nmw1VnpOSHJQT0JGeUJ4OE1LT1lWL2k3NUQyb01XTHgzTlcza1pMdnV3YlBCaXhBQlpnYzRGeWFDQT09Cg==",
+      "url": "https://github.com/adelredaly/a-whisper-updates/releases/download/v0.13.24/A-Whisper_0.13.24_x64-setup.exe"
     }
   }
 }
